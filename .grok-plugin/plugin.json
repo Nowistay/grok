@@ -1,0 +1,20 @@
+{
+  "name": "nowistay",
+  "displayName": "Nowistay",
+  "version": "1.0.0",
+  "description": "Run your vacation rental business from Grok: check bookings, availability, prices, guest messages, guest reviews, cleaning missions, welcome guides and property knowledge in Nowistay, then apply the changes you approve.",
+  "author": {
+    "name": "Nowistay",
+    "url": "https://www.nowistay.com"
+  },
+  "homepage": "https://www.nowistay.com",
+  "repository": "https://github.com/Nowistay/grok",
+  "license": "MIT",
+  "keywords": [
+    "nowistay",
+    "nowistay mcp",
+    "nowistay pms",
+    "nowistay ai co-host"
+  ],
+  "logo": "assets/logo.png"
+}
